@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto 12: Zona de Texto con Contador de Caracteres</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="project-header">
+            <h1><i class="fas fa-keyboard"></i> Proyecto 12: Zona de Texto Restringida</h1>
+            <p class="subtitle">Área de texto con contador de caracteres en vivo y límite máximo</p>
+        </header>
+
+        <main class="main-content">
+            <div class="project-description">
+                <h2><i class="fas fa-info-circle"></i> Descripción del Proyecto</h2>
+                <p>Este proyecto requiere crear un área de texto que rastree y muestre el número de caracteres escritos por el usuario, junto con un límite máximo de caracteres. El conteo se actualiza dinámicamente mientras el usuario escribe. Una vez alcanzado el límite, el área de texto evitará mayor entrada y el borde se pondrá rojo para indicar visualmente que se ha alcanzado el límite.</p>
+                
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Contador en tiempo real</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Límite máximo de 250 caracteres</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Indicación visual al alcanzar el límite</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-area-container">
+                <div class="text-area-header">
+                    <h3><i class="fas fa-edit"></i> Escribe tu Mensaje</h3>
+                    <p class="hint">Comienza a escribir...</p>
+                </div>
+                
+                <div class="text-area-wrapper">
+                    <textarea 
+                        id="messageTextarea" 
+                        class="text-area" 
+                        placeholder="Escribe tu mensaje aquí..." 
+                        maxlength="250"
+                        rows="6"></textarea>
+                    <div class="char-counter">
+                        <span id="charCount">0</span> / 250
+                    </div>
+                </div>
+                
+                <div class="usage-examples">
+                    <h4><i class="fas fa-lightbulb"></i> Ejemplos de uso:</h4>
+                    <p class="example">Mensajes cortos, comentarios, descripciones de productos, reseñas, etc.</p>
+                </div>
+            </div>
+
+            <div class="status-indicators">
+                <div class="indicator" id="normalIndicator">
+                    <div class="indicator-color normal"></div>
+                    <span>Estado normal</span>
+                </div>
+                <div class="indicator" id="warningIndicator">
+                    <div class="indicator-color warning"></div>
+                    <span>Cerca del límite (200+ caracteres)</span>
+                </div>
+                <div class="indicator" id="limitIndicator">
+                    <div class="indicator-color limit"></div>
+                    <span>Límite alcanzado (250 caracteres)</span>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Proyecto 12: Manipulación de elementos de entrada con JavaScript</p>
+            <p class="practice">Este proyecto ayuda a practicar la manipulación de elementos de entrada con JavaScript, el manejo de eventos de entrada del usuario y proporcionar retroalimentación en tiempo real para mejorar la experiencia del usuario.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
